@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Contacts</h1>
+
+    <a href="/add">Add Contact</a>
+
+    <ul>
+        {{range .}}
+            <li>{{"Name"}} - {{.Email}}</li>
+        {{end}}
+    </ul>
+</body>
+</html>
